@@ -14,4 +14,10 @@ package-lock.json
 **/wwwroot/js/reporting.thirdparty.bundle.js
 **/wwwroot/js/site.thirdparty.bundle.js
 **/wwwroot/js/viewer.part.bundle.js
+**/wwwroot/css/ace/
+*.csproj.user
 
+.vs/
+bin/
+obj/
+node_modules/

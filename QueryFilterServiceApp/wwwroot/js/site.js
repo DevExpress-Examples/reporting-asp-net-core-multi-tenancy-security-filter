@@ -1,7 +1,7 @@
 function InitDesigner(args) {
     var designer = args.designerModel;
     $(window).on('beforeunload', function (e) {
-        if (designer.isDirty()) {
+        if (designer.isDirty) {
             designer.navigateByReports.closeAll().done(function () {
                 return;
             });
